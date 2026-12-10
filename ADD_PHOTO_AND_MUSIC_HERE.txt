@@ -1,0 +1,3 @@
+Place her one photo here and name it her-photo.jpg.
+Place your music here and name it our-song.mp3.
+Then upload this entire assets folder with index.html to GitHub.
